@@ -526,6 +526,13 @@ section {
   color: var(--ink);
   flex: 1;
 }
+.telemetry-date {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
 .telemetry-status {
   font-family: var(--mono);
   font-size: 9px;

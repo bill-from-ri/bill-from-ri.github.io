@@ -1,5 +1,6 @@
 // About — bio + Live Telemetry card
 function About() {
+  const telemetryUpdated = "Nov 4, 2026";
   const telemetry = [
     { label: "Reading", value: "The Paper Menagerie", sub: "Ken Liu" },
     { label: "Bouldering", value: "V4-V5", sub: "CRG North Station" },
@@ -43,6 +44,7 @@ function About() {
           <aside className="telemetry-card" aria-label="Live telemetry">
             <div className="telemetry-head">
               <div className="telemetry-title">Recent Updates</div>
+              <div className="telemetry-date">{telemetryUpdated}</div>
             </div>
             <dl className="telemetry-list">
               {telemetry.map((t, i) => (

@@ -7,7 +7,7 @@ function Experience() {
       org: "Maven Bio",
       where: "Boston, MA",
       body:
-        "Building AI agents to accelerate biopharma business intelligence workflows. I contribute to our platform's main agent as well as various agentic automation processes within the site like our upcoming proactive monitoring system.",
+        "Building automated solutions to accelerate biopharma business intelligence workflows. I maintain our platform's data layer, which pulls insights from over 5,900 online sources and ensures accurate readouts with an agentic QA pipeline.",
       visual: "maven",
     },
     {
