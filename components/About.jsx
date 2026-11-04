@@ -1,10 +1,10 @@
 // About — bio + Live Telemetry card
 function About() {
   const telemetry = [
-    { label: "Reading", value: "Genghis Khan", sub: "Frank McLynn" },
+    { label: "Reading", value: "The Paper Menagerie", sub: "Ken Liu" },
     { label: "Bouldering", value: "V4-V5", sub: "CRG North Station" },
-    { label: "Listening", value: "The Attractions of Youth", sub: "Barns Courtney" },
-    { label: "Gaming", value: "Expedition 33", sub: "Sandfall Interactive" },
+    { label: "Listening", value: "Before Spring Ends", sub: "Wang OK" },
+    { label: "Gaming", value: "Crusader Kings 3", sub: "Paradox Interactive" },
   ];
 
   return (
