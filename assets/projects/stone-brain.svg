@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000"/>
+    </marker>
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="900" fill="#fff"/>
+
+  <!-- ===== Source documents ===== -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- doc 1: The Kaldian Empire (real infobox rows) -->
+    <path d="M60,120 H440 L480,160 V380 H60 Z" fill="#fff" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M440,120 V160 H480" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
+    <text x="84" y="162" font-family="Courier New, monospace" font-weight="bold" font-size="24" fill="#000">The Kaldian Empire</text>
+    <line x1="84" y1="182" x2="420" y2="182" stroke="#ccc" stroke-width="2"/>
+    <rect x="80" y="252" width="318" height="38" fill="#FFE599" rx="3"/>
+    <g font-size="26">
+      <text x="84" y="230" fill="#666">Capital</text>
+      <text x="200" y="230" fill="#000">Hrimfall</text>
+      <text x="84" y="280" fill="#666">Emperor</text>
+      <text x="200" y="280" fill="#000">Ludwig II Kalduin</text>
+      <text x="84" y="330" fill="#666">Motto</text>
+      <text x="200" y="330" fill="#000">Unite the realms.</text>
+    </g>
+
+    <!-- doc 2: Elduinian Geopolitics (hypothetical) -->
+    <path d="M60,520 H440 L480,560 V780 H60 Z" fill="#fff" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M440,520 V560 H480" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
+    <text x="84" y="562" font-family="Courier New, monospace" font-weight="bold" font-size="24" fill="#000">Elduinian Geopolitics</text>
+    <line x1="84" y1="582" x2="420" y2="582" stroke="#ccc" stroke-width="2"/>
+    <rect x="80" y="602" width="281" height="38" fill="#FFE599" rx="3"/>
+    <rect x="80" y="652" width="176" height="38" fill="#FFE599" rx="3"/>
+    <text font-size="26" fill="#000">
+      <tspan x="84" y="630">Lukas Kalduin, Emperor</tspan>
+      <tspan x="84" y="680">of the Kaldians, rules from</tspan>
+      <tspan x="84" y="730">the city of Hrimfall.</tspan>
+    </text>
+  </g>
+
+  <!-- ===== Extraction arrows (quote -> claim) ===== -->
+  <g fill="none" stroke="#666" stroke-width="2.5" stroke-dasharray="9 7">
+    <path d="M400,271 C 560,271 700,250 820,300" marker-end="url(#arrow-grey)"/>
+    <path d="M363,621 C 560,640 700,640 820,600" marker-end="url(#arrow-grey)"/>
+  </g>
+  <g font-family="Courier New, monospace" font-weight="bold" font-size="20" fill="#666" text-anchor="middle">
+    <text x="600" y="250">extract</text>
+    <text x="610" y="668">extract</text>
+  </g>
+
+  <!-- ===== Graph edges ===== -->
+  <g stroke="#000" stroke-width="3" fill="none">
+    <line x1="765" y1="403" x2="977" y2="246" marker-end="url(#arrow)"/>
+    <line x1="765" y1="497" x2="977" y2="654" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="Courier New, monospace" font-weight="bold" font-size="22" fill="#666" text-anchor="middle">
+    <rect x="818" y="294" width="130" height="30" fill="#fff"/>
+    <text x="883" y="316">ruled_by</text>
+    <rect x="818" y="576" width="130" height="30" fill="#fff"/>
+    <text x="883" y="598">ruled_by</text>
+  </g>
+
+  <!-- ===== Nodes ===== -->
+  <g font-family="Courier New, monospace" font-weight="bold" font-size="26" fill="#000" text-anchor="middle">
+    <circle cx="700" cy="450" r="80" fill="#F6B26B"/>
+    <text x="700" y="444">Kaldian</text>
+    <text x="700" y="474">Empire</text>
+    <circle cx="1040" cy="200" r="75" fill="#93C47D"/>
+    <text x="1040" y="194" font-size="23">Ludwig II</text>
+    <text x="1040" y="224" font-size="23">Kalduin</text>
+    <circle cx="1040" cy="700" r="75" fill="#93C47D"/>
+    <text x="1040" y="694" font-size="23">Lukas</text>
+    <text x="1040" y="724" font-size="23">Kalduin</text>
+  </g>
+
+  <!-- ===== Conflict ===== -->
+  <g stroke="#CC0000" stroke-width="3" stroke-dasharray="8 6" fill="none">
+    <line x1="1040" y1="278" x2="1040" y2="418"/>
+    <line x1="1040" y1="482" x2="1040" y2="622"/>
+  </g>
+  <rect x="955" y="418" width="170" height="64" rx="12" fill="#E06666"/>
+  <text x="1040" y="459" font-family="Courier New, monospace" font-weight="bold" font-size="26" fill="#000" text-anchor="middle">✕ CONFLICT</text>
+</svg>

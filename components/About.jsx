@@ -61,7 +61,7 @@ function About() {
           <div className="doc-cta">
             <a
               className="doc-btn"
-              href="docs/CVs/Resume%2026_8_4.pdf"
+              href="docs/CVs/Resume%2026_11_15.pdf"
               target="_blank"
               rel="noreferrer"
             >

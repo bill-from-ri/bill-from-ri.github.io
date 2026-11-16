@@ -2,7 +2,21 @@
 const STACK_BASE = 180;   // CSS sticky `top` shared by every card — sits below the sticky tabs (top:64 + ~76 tall) with a ~40px gap
 
 function Projects() {
-  const projects = [
+  const allProjects = [
+    {
+      id: "stonebrain",
+      label: "Stone Brain",
+      date: "Aug–Nov 2026",
+      org: "Personal project",
+      tag: "Knowledge Graphs",
+      headline: "A continuity checker for my worldbuilding.",
+      body:
+        "A full-stack app that syncs with a folder of my worldbuilding documents. It uses an LLM to extract claims (each backed by quotes) into a typed knowledge graph. The app flags claims that contradict each other and presents them to the user for both manual and automated resolution.",
+      chips: ["Ontology Design", "Relation Extraction", "Postgres", "TypeScript"],
+      links: [{ label: "GitHub", href: "https://github.com/bill-from-ri/stone-brain "}],
+      visual: "stonebrain",
+      accent: "#8B1A1A",
+    },
     {
       id: "rfl",
       label: "The RFL Agent",
@@ -54,6 +68,7 @@ function Projects() {
     },
     {
       id: "kgrag",
+      hidden: true, // superseded by Stone Brain; set to false to restore
       label: "KG-RAG Chatbot",
       date: "April 2025",
       org: "Full-stack interview project",
@@ -84,6 +99,7 @@ function Projects() {
       accent: "#5A3A7A",
     },
   ];
+  const projects = allProjects.filter((p) => !p.hidden);
 
   const stackRef = useRef(null);
   const tabsRef = useRef(null);
@@ -224,6 +240,7 @@ function ProjectVisual({ kind, accent, label }) {
     jebs: "assets/projects/jebs.png",
     worldmodels: "assets/projects/thesis.gif",
     kgrag: "assets/projects/knowledge-graph.png",
+    stonebrain: "assets/projects/stone-brain.png",
   };
   const [imgFailed, setImgFailed] = useState(false);
   const imgSrc = images[kind];
