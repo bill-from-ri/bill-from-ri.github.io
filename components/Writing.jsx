@@ -2,14 +2,14 @@
 function Writing() {
   const works = [    
     {
-      id: "zhusan",
-      kind: "Serialized Fiction",
+      id: "sankon",
+      kind: "Novel",
       year: "coming soon",
-      title: "The Zhusan Cycle",
-      genre: "Fantasy",
-      blurb: "As the realm fractures, four heroes must either restore the Empire's glory or tear it down themselves.",
-      domain: "substack.com",
-      link: "https://zhusancycle.substack.com/",
+      title: "Unnamed Project",
+      genre: "Sci-fi",
+      blurb: "A spy in a colonial world must choose between the land he was born in and the land that raised him.",
+      domain: "",
+      link: "",
       tintFrom: "#2A1F1A",
       tintTo: "#5A3A2A",
       hasCover: false,
@@ -75,9 +75,15 @@ function Writing() {
       </p>
 
       <div className="writing-grid">
-        {works.map((w) => (
+        {works.map((w) => {
+          // Cards without a link still get hover styling but aren't clickable.
+          const Wrapper = w.link ? "a" : "div";
+          const wrapperProps = w.link
+            ? { href: w.link, target: "_blank", rel: "noreferrer" }
+            : {};
+          return (
           <article key={w.id} className="wcard" style={{ "--t1": w.tintFrom, "--t2": w.tintTo }}>
-            <a className="wcard-link" href={w.link} target="_blank" rel="noreferrer">
+            <Wrapper className="wcard-link" {...wrapperProps}>
               <div className="wcard-media">
                 {w.hasCover ? (
                   <img src={w.image} alt={w.title} style={{ objectPosition: w.imagePosition }} />
@@ -103,13 +109,21 @@ function Writing() {
                 <h3 className="wcard-title">{w.title}</h3>
                 <p className="wcard-blurb">{w.blurb}</p>
                 <div className="wcard-foot">
-                  <span className="wcard-cta">VIEW DETAILS <span aria-hidden>→</span></span>
-                  <span className="wcard-domain mono">{w.domain} ↗</span>
+                  {w.link ? (
+                    <>
+                      <span className="wcard-cta">VIEW DETAILS <span aria-hidden>→</span></span>
+                      <span className="wcard-domain mono">{w.domain} ↗</span>
+                    </>
+                  ) : (
+                    // Empty row keeps the divider and matches linked cards' height.
+                    <span className="wcard-cta" aria-hidden>&nbsp;</span>
+                  )}
                 </div>
               </div>
-            </a>
+            </Wrapper>
           </article>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
