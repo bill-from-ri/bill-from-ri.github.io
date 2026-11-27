@@ -1,5 +1,10 @@
 [
   {
+    "title": "The 2026 Ebola Epidemic",
+    "date": "November 27, 2026",
+    "embed": "https://billxia.substack.com/p/the-2026-ebola-epidemic"
+  },
+  {
     "title": "Simulating the Pandemic",
     "date": "June 12, 2026",
     "embed": "https://billxia.substack.com/p/simulating-the-covid-19-pandemic"
@@ -8,10 +13,5 @@
     "title": "Modeling Epidemics",
     "date": "May 26, 2026",
     "embed": "https://billxia.substack.com/p/modeling-epidemics"
-  },
-  {
-    "title": "Public Health Policy",
-    "date": "May 16, 2026",
-    "embed": "https://billxia.substack.com/p/public-health-policy"
   }
 ]
